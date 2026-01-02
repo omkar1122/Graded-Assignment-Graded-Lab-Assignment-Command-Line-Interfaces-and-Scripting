@@ -1,0 +1,76 @@
+1. File Creation
+echo "Sample data for link testing" > ~/sample_data.txt
+
+
+Explanation:
+Creates a file and writes sample content into it.
+
+2. Hard Link Creation
+ln ~/sample_data.txt ~/sample_hard.txt
+
+
+Explanation:
+Creates a hard link pointing to the same inode as the original file.
+
+
+
+3. Symbolic Link Creation
+ln -s ~/sample_data.txt ~/sample_soft.txt
+
+
+Explanation:
+Creates a symbolic link that points to the original file path.
+
+
+4. Inode Verification
+ls -i ~/sample_data.txt ~/sample_hard.txt ~/sample_soft.txt
+
+
+Explanation:
+Displays inode numbers of all three files.
+
+
+5. Inode Analysis
+
+Explanation:
+sample_data.txt and sample_hard.txt share
+the same inode because hard links point to the same physical file, 
+while symbolic links have a different inode.
+
+6. File Metadata Inspection
+stat ~/sample_data.txt
+
+
+Explanation:
+Displays detailed metadata including permissions, ownership, size, and timestamps.
+
+7. Disk Usage Check
+du -sh ~
+
+
+Explanation:
+Shows total disk usage of my home directory in a human-readable format.
+
+8. File Size Overview
+ls -lh ~
+
+
+Explanation:
+Lists file sizes in a readable format for all files in the home directory.
+
+9. Link Deletion Test
+rm ~/sample_soft.txt
+cat ~/sample_data.txt
+
+
+Explanation:
+Deleting the symbolic link does not affect the original file, proving link independence.
+
+
+10. Disk Utility Demonstration
+du -h ~ | head
+df -h
+
+
+Explanation:
+du shows directory sizes, while df displays filesystem disk space usage.

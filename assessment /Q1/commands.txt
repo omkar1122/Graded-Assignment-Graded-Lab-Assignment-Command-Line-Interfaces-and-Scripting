@@ -1,0 +1,89 @@
+1. User Identity Verification
+whoami
+groups
+Explanation:
+This command displays my currently logged-in username and all Linux groups associated with my account, confirming my user identity and access level.
+
+2. Workspace Validation
+pwd
+ls -l
+
+
+Explanation:
+pwd shows the current working directory, and ls -l lists all
+files and directories with detailed permissions, ownership, size, and timestamps.
+
+
+
+3. Environment Confirmation File
+echo "Linux user environment verified" > user_info.txt
+
+
+Explanation:
+This command creates a file named user_info.txt and writes the 
+specified verification message into it.
+
+
+
+
+4. File Integrity Check
+wc -c user_info.txt
+
+
+Explanation:
+This command counts the number of characters present in 
+user_info.txt, verifying the file’s content integrity.
+
+
+
+5. Learning the Tools
+man mkdir
+
+
+Explanation:
+I accessed the manual page of mkdir. One useful option is -p,
+ which creates parent directories automatically if they do not exist.
+
+
+ 6. Home Directory Inspection
+ls ~
+
+
+Explanation:
+This lists the contents of my home directory in alphabetical order by default.
+
+
+
+7. Log Investigation
+grep "admin" log.txt
+
+
+Explanation:
+This command searches for the word admin in log.txt and displays only the matching lines.
+
+
+
+8. System Information Check
+uname -r
+
+
+Explanation:
+This displays the Linux kernel version currently running on the system.
+
+
+
+9. Network Connectivity Test
+ping -c 4 www.google.com
+
+
+Explanation:
+This sends ICMP packets to Google to verify that the system has active network connectivity.
+
+
+10. System Health Awareness
+uptime
+
+
+Explanation:
+This command shows how long the system has been running, the number
+ of logged-in users, and the system load averages.

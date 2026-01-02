@@ -1,0 +1,76 @@
+1. System Uptime Verification
+uptime
+
+
+Explanation:
+Displays how long the system has been running since the last boot.
+
+
+2. User Process Listing
+ps -u $USER
+
+
+Explanation:
+Lists all processes currently running under my user account.
+
+
+3. CPU Usage Analysis
+top
+
+
+Explanation:
+Displays real-time process usage; the top entry shows the highest CPU-consuming process.
+
+4. Background Process Execution
+sleep 300 &
+jobs
+
+
+Explanation:
+Starts a background process and confirms it is running.
+
+5. Process Priority Management
+renice 10 -p <PID>
+
+
+Explanation:
+Changes the niceness value (priority) of a running process.
+
+6. Memory Usage Monitoring
+free -h
+
+
+Explanation:
+Displays memory usage statistics in a human-readable format.
+
+
+7. Disk Space Inspection
+df -h ~
+
+
+Explanation:
+Shows disk usage of the filesystem containing my home directory.
+
+
+8. Shell Identification
+echo $SHELL
+
+
+Explanation:
+Displays the name of the shell currently in use.
+
+
+9. Output Redirection
+uname -a > system_report.txt
+
+
+Explanation:
+Redirects system information output into system_report.txt.
+
+
+10. Disk Usage Visualization
+ncdu ~
+
+
+Explanation:
+ncdu provides an interactive, visual representation of disk usage for directories and files.

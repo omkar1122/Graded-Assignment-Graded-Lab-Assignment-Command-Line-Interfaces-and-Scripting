@@ -1,0 +1,88 @@
+1. Project Workspace Setup
+mkdir ~/documents
+
+
+Explanation:
+Creates a directory named documents inside my home directory to store project files.
+
+
+2. File Creation
+cd ~/documents
+touch plan.txt
+
+
+Explanation:
+Navigates into the directory and creates an empty file named plan.txt.
+
+
+
+3. Content Addition
+echo "Complete Linux lab assignment today" > plan.txt
+
+
+Explanation:
+Writes sample project-related text into plan.txt.
+
+
+4. File Metadata Verification
+ls -l plan.txt
+
+
+Explanation:
+Displays file permissions, ownership, size, and timestamps,
+ confirming my username as the owner.
+
+
+ 5. File Duplication
+cp plan.txt plan_copy.txt
+
+
+Explanation:
+Creates a duplicate of plan.txt named plan_copy.txt.
+
+
+
+
+6. Directory Renaming
+cd ~
+mv documents project_documents
+
+
+Explanation:
+Renames the directory to better reflect the project context.
+
+
+
+7. Archival Structure
+mkdir ~/project_documents/archive
+
+
+Explanation:
+Creates a subdirectory for archiving files.
+
+
+
+8. File Organization
+mv ~/project_documents/plan_copy.txt ~/project_documents/archive/
+
+
+Explanation:
+Moves the copied plan file into the archive folder.
+
+
+
+9. Recursive Listing
+ls -R ~/project_documents
+
+
+Explanation:
+Recursively lists all files and directories to display the complete folder structure.
+
+
+
+10. Path Verification
+realpath ~/project_documents/archive/plan_copy.txt
+
+
+Explanation:
+Displays the absolute path of plan_copy.txt after it has been moved.
